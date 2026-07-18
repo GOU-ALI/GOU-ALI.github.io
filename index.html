@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gou-Ali Abdellatif — Senior Data Engineer</title>
+<meta name="description" content="Senior Data Engineer spécialisé en architecture cloud et pipelines de données à grande échelle. 8+ ans d'expérience en banque, télécom et retail.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__mark" aria-label="Retour en haut">
+      <span class="nav__mark-node"></span>GA
+    </a>
+
+    <nav class="nav__links" id="nav-links">
+      <a href="#about">À propos</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#experience">Expériences</a>
+      <a href="#projects">Projets</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav__actions">
+      <button class="theme-toggle" id="theme-toggle" aria-label="Changer de thème" title="Changer de thème">
+        <svg class="icon icon--sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <svg class="icon icon--moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <a class="btn btn--ghost btn--sm" href="GOU-ALI_ABDELLATIF_CV_2026.pdf" download>CV</a>
+      <button class="nav__burger" id="nav-burger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#about">À propos</a>
+  <a href="#expertise">Expertise</a>
+  <a href="#experience">Expériences</a>
+  <a href="#projects">Projets</a>
+  <a href="#certifications">Certifications</a>
+  <a href="#services">Services</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero__bg" aria-hidden="true">
+    <div class="hero__grid"></div>
+    <svg class="hero__pipeline" viewBox="0 0 900 560" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <g class="pipeline-links" stroke-width="1.4" fill="none">
+        <path id="p1" d="M80,120 C220,120 220,90 360,90" />
+        <path id="p2" d="M80,280 C220,280 220,90 360,90" />
+        <path id="p3" d="M80,440 C220,440 220,90 360,90" />
+        <path id="p4" d="M360,90 C480,90 480,220 600,220" />
+        <path id="p5" d="M360,90 C480,90 480,360 600,360" />
+        <path id="p6" d="M600,220 C700,220 700,290 820,290" />
+        <path id="p7" d="M600,360 C700,360 700,290 820,290" />
+      </g>
+      <g class="pipeline-flow" stroke-width="2" fill="none" stroke-linecap="round">
+        <path d="M80,120 C220,120 220,90 360,90" />
+        <path d="M360,90 C480,90 480,220 600,220" />
+        <path d="M600,220 C700,220 700,290 820,290" />
+      </g>
+      <!-- Paquets de données voyageant sur le pipeline -->
+      <g class="pipeline-packets">
+        <circle r="3.2" class="packet packet--cyan">
+          <animateMotion dur="4.2s" repeatCount="indefinite" path="M80,120 C220,120 220,90 360,90 C480,90 480,220 600,220 C700,220 700,290 820,290"/>
+        </circle>
+        <circle r="2.6" class="packet packet--violet">
+          <animateMotion dur="5.6s" begin="1.2s" repeatCount="indefinite" path="M80,280 C220,280 220,90 360,90 C480,90 480,360 600,360 C700,360 700,290 820,290"/>
+        </circle>
+        <circle r="2.6" class="packet packet--cyan">
+          <animateMotion dur="6.4s" begin="2.6s" repeatCount="indefinite" path="M80,440 C220,440 220,90 360,90 C480,90 480,220 600,220 C700,220 700,290 820,290"/>
+        </circle>
+      </g>
+      <g class="pipeline-nodes">
+        <circle class="node node--a" cx="80" cy="120" r="5"/>
+        <circle class="node node--a" cx="80" cy="280" r="5"/>
+        <circle class="node node--a" cx="80" cy="440" r="5"/>
+        <circle class="node node--b node--pulse" cx="360" cy="90" r="7"/>
+        <circle class="node node--c" cx="600" cy="220" r="6"/>
+        <circle class="node node--c" cx="600" cy="360" r="6"/>
+        <circle class="node node--d node--pulse" cx="820" cy="290" r="8"/>
+      </g>
+      <g class="pipeline-labels">
+        <text x="80" y="480" text-anchor="middle">SOURCES</text>
+        <text x="360" y="66" text-anchor="middle">INGEST</text>
+        <text x="600" y="196" text-anchor="middle">PROCESS</text>
+        <text x="600" y="392" text-anchor="middle">STORE</text>
+        <text x="820" y="322" text-anchor="middle">EXPOSE</text>
+      </g>
+    </svg>
+  </div>
+
+  <div class="hero__content container">
+    <p class="eyebrow">Data Engineering · Cloud · Architecture distribuée</p>
+    <h1 class="hero__name">Gou-Ali Abdellatif</h1>
+    <p class="hero__role">Senior Data Engineer — Architecture Cloud &amp; Pipelines à grande échelle</p>
+    <p class="hero__tagline">Je conçois et fiabilise les plateformes data qui font tourner les systèmes critiques — banque, télécom, retail.</p>
+
+    <div class="hero__cta">
+      <a href="#projects" class="btn btn--primary">Voir les projets</a>
+      <a href="GOU-ALI_ABDELLATIF_CV_2026.pdf" class="btn btn--ghost" download>Télécharger le CV</a>
+      <a href="#contact" class="btn btn--text">Me contacter →</a>
+    </div>
+
+    <div class="hero__social">
+      <a href="https://linkedin.com/in/gou-ali-abdellatif" target="_blank" rel="noopener">LinkedIn</a>
+      <span class="dot">·</span>
+      <a href="https://github.com/GOU-ALI" target="_blank" rel="noopener">GitHub</a>
+      <span class="dot">·</span>
+      <span>Casablanca, Maroc</span>
+    </div>
+
+    <div class="telemetry" aria-hidden="true">
+      <div class="telemetry__bar">
+        <span class="telemetry__led"></span>
+        <span class="telemetry__title">OPS://profile.status</span>
+        <span class="telemetry__uptime">8Y+ UPTIME</span>
+      </div>
+      <div class="telemetry__body" id="telemetry-body">
+        <div class="telemetry__line" data-line="[cloud]      GCP · AWS · Azure ............ ACTIVE"></div>
+        <div class="telemetry__line" data-line="[pipeline]   Spark · Kafka · dbt .......... RUNNING"></div>
+        <div class="telemetry__line" data-line="[orchestr.]  Airflow · Composer ........... SCHEDULED"></div>
+        <div class="telemetry__line" data-line="[mission]    Carrefour FR — Phenix ........ IN&nbsp;PROGRESS"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INDICATEURS ============ -->
+<section class="stats container" aria-label="Indicateurs professionnels">
+  <div class="stats__grid">
+    <div class="stat">
+      <span class="stat__value" data-count="8" data-suffix="+">8+</span>
+      <span class="stat__label">ans d'expérience</span>
+    </div>
+    <div class="stat">
+      <span class="stat__value" data-count="3">3</span>
+      <span class="stat__label">clouds maîtrisés<br>GCP · AWS · Azure</span>
+    </div>
+    <div class="stat">
+      <span class="stat__value" data-count="3">3</span>
+      <span class="stat__label">secteurs<br>Banque · Télécom · Retail</span>
+    </div>
+    <div class="stat">
+      <span class="stat__value" data-count="7">7</span>
+      <span class="stat__label">missions menées</span>
+    </div>
+    <div class="stat">
+      <span class="stat__value" data-count="2">2</span>
+      <span class="stat__label">certifications<br>1 obtenue · 1 en cours</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ À PROPOS ============ -->
+<section class="about container" id="about">
+  <div class="section-head">
+    <p class="eyebrow">01 — À propos</p>
+    <h2>Fiabiliser la donnée, à l'échelle des systèmes critiques</h2>
+  </div>
+
+  <div class="about__grid">
+    <div class="about__text">
+      <p>Depuis plus de 8 ans, je conçois des plateformes de données pour des organisations où l'erreur n'est pas une option : banques, opérateurs télécom, grands groupes de distribution. Mon terrain de jeu, ce sont les pipelines Spark et Scala à grande échelle, les architectures cloud multi-environnements, et les migrations critiques où la continuité de service est non négociable.</p>
+      <p>Je construis des systèmes pensés pour durer : orchestration claire avec Airflow, qualité de données vérifiée en continu, infrastructure versionnée avec Terraform, et déploiements sécurisés par CI/CD. Je travaille aussi bien au contact des équipes techniques que des métiers, avec un objectif constant : livrer des données prêtes à être utilisées pour décider.</p>
+      <p>Plus récemment, j'ai élargi mon terrain vers l'intelligence artificielle appliquée, en concevant de bout en bout un bot GenAI déployé sur GCP — preuve qu'une base data solide est le meilleur point de départ pour l'IA en production.</p>
+    </div>
+
+    <div class="about__values">
+      <div class="value-card">
+        <span class="value-card__num">01</span>
+        <h3>Rigueur bancaire</h3>
+        <p>Habitué aux environnements hautement sécurisés, où robustesse et traçabilité priment sur la vitesse.</p>
+      </div>
+      <div class="value-card">
+        <span class="value-card__num">02</span>
+        <h3>Vision multi-cloud</h3>
+        <p>GCP, AWS et Azure maîtrisés en production — un profil rare, transverse aux écosystèmes.</p>
+      </div>
+      <div class="value-card">
+        <span class="value-card__num">03</span>
+        <h3>Migrations critiques</h3>
+        <p>Expérience concrète du pilotage de migrations de plateformes sans interruption de service.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERTISE TECHNIQUE ============ -->
+<section class="expertise container" id="expertise">
+  <div class="section-head">
+    <p class="eyebrow">02 — Expertise</p>
+    <h2>Domaines de compétence</h2>
+  </div>
+
+  <div class="expertise__grid">
+    <article class="domain-card">
+      <h3>Data Engineering &amp; Langages</h3>
+      <div class="tags">
+        <span class="tag tag--strong">Scala — avancé</span>
+        <span class="tag tag--strong">SQL — avancé</span>
+        <span class="tag">Python</span>
+        <span class="tag">Java — intermédiaire</span>
+        <span class="tag">Programmation fonctionnelle</span>
+        <span class="tag">Cats</span>
+      </div>
+    </article>
+
+    <article class="domain-card">
+      <h3>Big Data &amp; Traitement distribué</h3>
+      <div class="tags">
+        <span class="tag tag--strong">Spark</span>
+        <span class="tag tag--strong">Kafka</span>
+        <span class="tag">Hive</span>
+        <span class="tag">HDFS</span>
+        <span class="tag">Iceberg</span>
+        <span class="tag">Dremio</span>
+      </div>
+    </article>
+
+    <article class="domain-card">
+      <h3>Cloud &amp; Plateformes</h3>
+      <div class="tags">
+        <span class="tag tag--strong">GCP — BigQuery, Cloud Run</span>
+        <span class="tag tag--strong">AWS — S3, EMR, ECS</span>
+        <span class="tag tag--strong">Azure — Databricks, ADF, Synapse</span>
+        <span class="tag">Snowflake</span>
+        <span class="tag">Cloudera</span>
+      </div>
+    </article>
+
+    <article class="domain-card">
+      <h3>Orchestration &amp; DevOps</h3>
+      <div class="tags">
+        <span class="tag tag--strong">Airflow</span>
+        <span class="tag">Oozie</span>
+        <span class="tag">Kubernetes</span>
+        <span class="tag">Docker</span>
+        <span class="tag tag--strong">Terraform — certifié</span>
+        <span class="tag">CI/CD — GitLab, Jenkins, Azure DevOps</span>
+      </div>
+    </article>
+
+    <article class="domain-card">
+      <h3>Data Quality &amp; Modélisation</h3>
+      <div class="tags">
+        <span class="tag tag--strong">dbt</span>
+        <span class="tag">Deequ</span>
+        <span class="tag">Hive Metastore</span>
+        <span class="tag">Conception de catalogues</span>
+      </div>
+    </article>
+
+    <article class="domain-card">
+      <h3>Messagerie &amp; Indexation</h3>
+      <div class="tags">
+        <span class="tag">Kafka</span>
+        <span class="tag">Pub/Sub</span>
+        <span class="tag">Schema Registry</span>
+        <span class="tag">Elasticsearch</span>
+        <span class="tag">Solr</span>
+      </div>
+    </article>
+
+    <article class="domain-card domain-card--accent">
+      <h3>IA générative <span class="badge-mini">émergent</span></h3>
+      <div class="tags">
+        <span class="tag tag--violet">Bot GenAI — Python</span>
+        <span class="tag tag--violet">Cloud Run / FastAPI</span>
+        <span class="tag tag--violet">Firebase Auth</span>
+        <span class="tag tag--violet">BigQuery Analytics</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ ARCHITECTURE DE COMPÉTENCES ============ -->
+<section class="architecture container" id="architecture">
+  <div class="section-head">
+    <p class="eyebrow">03 — Écosystème</p>
+    <h2>Architecture de compétences</h2>
+    <p class="section-sub">De la source à l'exposition — les couches que je conçois et que j'opère au quotidien.</p>
+  </div>
+
+  <div class="layers">
+    <div class="layer">
+      <span class="layer__index">01</span>
+      <div class="layer__body">
+        <h4>Sources</h4>
+        <p>SQL Server, OData, flux applicatifs, fichiers plats</p>
+      </div>
+    </div>
+    <div class="layer">
+      <span class="layer__index">02</span>
+      <div class="layer__body">
+        <h4>Ingestion</h4>
+        <p>Kafka, Pub/Sub, Cloud Storage, parsing &amp; contrôle qualité</p>
+      </div>
+    </div>
+    <div class="layer">
+      <span class="layer__index">03</span>
+      <div class="layer__body">
+        <h4>Traitement</h4>
+        <p>Spark, PySpark, Scala, dbt</p>
+      </div>
+    </div>
+    <div class="layer">
+      <span class="layer__index">04</span>
+      <div class="layer__body">
+        <h4>Stockage</h4>
+        <p>HDFS, Iceberg, Hive, Object Storage, BigQuery, ADLS</p>
+      </div>
+    </div>
+    <div class="layer">
+      <span class="layer__index">05</span>
+      <div class="layer__body">
+        <h4>Orchestration</h4>
+        <p>Airflow, Composer, Oozie</p>
+      </div>
+    </div>
+    <div class="layer">
+      <span class="layer__index">06</span>
+      <div class="layer__body">
+        <h4>Exposition</h4>
+        <p>Dremio, BigQuery, QuickSight</p>
+      </div>
+    </div>
+    <div class="layer">
+      <span class="layer__index">07</span>
+      <div class="layer__body">
+        <h4>Infrastructure</h4>
+        <p>Terraform, Kubernetes, Docker, CI/CD</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPÉRIENCES ============ -->
+<section class="experience container" id="experience">
+  <div class="section-head">
+    <p class="eyebrow">04 — Parcours</p>
+    <h2>Expériences professionnelles</h2>
+  </div>
+
+  <div class="timeline">
+
+    <article class="tl-item">
+      <div class="tl-marker"></div>
+      <div class="tl-content">
+        <div class="tl-head">
+          <h3>Data Engineer Freelance</h3>
+          <span class="tl-period">Mars 2026 — Présent</span>
+        </div>
+        <p class="tl-company">Carrefour France · Retail</p>
+        <p>Intervention sur les pipelines de données du projet Phenix (BDI), orchestrés via GCP Composer et exposés sur BigQuery. Modélisation et transformation des données avec dbt.</p>
+        <ul>
+          <li>Diagnostic et résolution d'incidents d'ingestion (parsing, encodage, pertes de lignes) sur des flux issus de Cloud Storage</li>
+          <li>Maintien des règles de qualité et de contrôle des données, gestion des déploiements CI/CD sur plusieurs environnements</li>
+          <li>Utilisation de Cloud Run pour le routage et le traitement des fichiers entrants</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">GCP</span><span class="tag">BigQuery</span><span class="tag">Composer</span><span class="tag">dbt</span><span class="tag">Cloud Run</span><span class="tag">CI/CD</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="tl-item">
+      <div class="tl-marker"></div>
+      <div class="tl-content">
+        <div class="tl-head">
+          <h3>Senior Data Engineer Freelance</h3>
+          <span class="tl-period">Oct 2025 — Fév 2026</span>
+        </div>
+        <p class="tl-company">BMCI · Banque</p>
+        <p>Pilotage d'une migration critique de plateforme data en environnement bancaire sécurisé.</p>
+        <ul>
+          <li>Travail approfondi sur la plateforme Cloudera et expertise en migration de données</li>
+          <li>Réalisation d'une migration critique vers DataHub v2 sur le cloud privé IBM</li>
+          <li>Pilotage de la migration des ordonnancements d'Autosys vers Airflow, et refonte des jobs Spark Scala pour la migration Hadoop Cloudera vers COS</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">Cloudera</span><span class="tag">DataHub v2</span><span class="tag">Airflow</span><span class="tag">Spark Scala</span><span class="tag">IBM COS</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="tl-item">
+      <div class="tl-marker"></div>
+      <div class="tl-content">
+        <div class="tl-head">
+          <h3>Senior Data Engineer Freelance</h3>
+          <span class="tl-period">Avril 2023 — Oct 2025</span>
+        </div>
+        <p class="tl-company">Société Générale Maroc · Banque</p>
+        <p>Construction d'une plateforme de données évolutive en environnement bancaire hautement sécurisé.</p>
+        <ul>
+          <li>Architecture d'une plateforme utilisant Nutanix Object Storage intégrée à des traitements Spark sur cluster Kubernetes</li>
+          <li>Conception et maintenance de l'architecture du catalogue Hive Metastore</li>
+          <li>Pipelines de transformation en PySpark orchestrés via Airflow, données exposées via Dremio pour l'analytique en libre-service</li>
+          <li>Implémentation de pratiques CI/CD et conception de jobs modulaires</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">Nutanix</span><span class="tag">Kubernetes</span><span class="tag">PySpark</span><span class="tag">Airflow</span><span class="tag">Dremio</span><span class="tag">Hive Metastore</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="tl-item">
+      <div class="tl-marker"></div>
+      <div class="tl-content">
+        <div class="tl-head">
+          <h3>Data Engineer</h3>
+          <span class="tl-period">Déc 2022 — Avr 2023</span>
+        </div>
+        <p class="tl-company">Artefact · OCP Nutricrops · Industrie</p>
+        <p>Conception et déploiement d'une plateforme de données sur Azure, infrastructure en Terraform.</p>
+        <ul>
+          <li>Développement de pipelines ELT de bout en bout depuis multiples sources (OData, SQL Server) vers Azure Data Lake Storage</li>
+          <li>Utilisation de DBT, Azure Databricks et ADF, automatisation CI/CD sur Azure DevOps</li>
+          <li>Mise en œuvre de modèles de données et mécanismes de sécurité pour la protection des données sensibles</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">Azure</span><span class="tag">Terraform</span><span class="tag">DBT</span><span class="tag">Databricks</span><span class="tag">ADF</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="tl-item">
+      <div class="tl-marker"></div>
+      <div class="tl-content">
+        <div class="tl-head">
+          <h3>Data Engineer</h3>
+          <span class="tl-period">Juin 2022 — Déc 2022</span>
+        </div>
+        <p class="tl-company">Artefact · Orange MEA · Télécom</p>
+        <p>Pipelines de données évolutifs et développement d'un bot GenAI de bout en bout sur GCP.</p>
+        <ul>
+          <li>Construction de pipelines avec Spark Scala, Starburst, Hive et HDFS pour l'analyse haute performance</li>
+          <li>Développement du Bot Tutogenius (GenAI) : Cloud Run/FastAPI, Cloud Storage, Firebase Auth, BigQuery</li>
+          <li>Automatisation du provisionnement d'infrastructure via Terraform intégré aux pipelines CI/CD</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">Spark Scala</span><span class="tag">Starburst</span><span class="tag tag--violet">GenAI</span><span class="tag">GCP</span><span class="tag">Terraform</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="tl-item">
+      <div class="tl-marker"></div>
+      <div class="tl-content">
+        <div class="tl-head">
+          <h3>Data Engineer</h3>
+          <span class="tl-period">Mars 2021 — Juin 2022</span>
+        </div>
+        <p class="tl-company">IDEMIA · Technologie</p>
+        <p>Pipelines de données de bout en bout et services de données temps réel sur AWS.</p>
+        <ul>
+          <li>Conception et orchestration de pipelines avec Apache Airflow, AWS (S3, EMR, ECS) et Amazon QuickSight</li>
+          <li>Transformations avancées avec Spark Scala et Python, garantissant qualité des données et performance</li>
+          <li>Livraison de tableaux de bord temps réel à travers l'organisation</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">AWS</span><span class="tag">Airflow</span><span class="tag">Spark Scala</span><span class="tag">QuickSight</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="tl-item">
+      <div class="tl-marker"></div>
+      <div class="tl-content">
+        <div class="tl-head">
+          <h3>Data Engineer</h3>
+          <span class="tl-period">Fév 2018 — Mars 2021</span>
+        </div>
+        <p class="tl-company">Attijariwafa Bank · Banque</p>
+        <p>Pipelines distribués et flux financiers critiques sur plateforme Cloudera.</p>
+        <ul>
+          <li>Développement de pipelines avec Spark Scala, Kafka et Hive, gestion de la sérialisation via Schema Registry</li>
+          <li>Intégration de composants Java dans les jobs Spark et systèmes temps réel</li>
+          <li>Orchestration des workflows batch et streaming via Airflow et Oozie</li>
+          <li>Optimisation de requêtes SQL complexes sur des datasets massifs</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">Cloudera</span><span class="tag">Spark Scala</span><span class="tag">Kafka</span><span class="tag">Schema Registry</span><span class="tag">Java</span>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ PROJETS SÉLECTIONNÉS ============ -->
+<section class="projects container" id="projects">
+  <div class="section-head">
+    <p class="eyebrow">05 — Réalisations</p>
+    <h2>Projets sélectionnés</h2>
+  </div>
+
+  <div class="projects__grid">
+
+    <article class="project-card" data-case="bmci">
+      <div class="project-card__top">
+        <span class="tag tag--strong">Étude de cas</span>
+        <span class="project-card__year">2025–2026</span>
+      </div>
+      <h3>Migration Cloudera → COS &amp; DataHub v2</h3>
+      <p>Pilotage d'une migration critique de plateforme data en environnement bancaire, sans interruption de service.</p>
+      <div class="tags"><span class="tag">Cloudera</span><span class="tag">DataHub v2</span><span class="tag">Airflow</span></div>
+      <button class="project-card__link" data-open-case="bmci">Voir l'étude de cas →</button>
+    </article>
+
+    <article class="project-card" data-case="sg">
+      <div class="project-card__top">
+        <span class="tag tag--strong">Étude de cas</span>
+        <span class="project-card__year">2023–2025</span>
+      </div>
+      <h3>Plateforme data évolutive — Nutanix &amp; Kubernetes</h3>
+      <p>Architecture d'une plateforme data bancaire à partir de zéro, du catalogue à l'exposition en libre-service.</p>
+      <div class="tags"><span class="tag">Kubernetes</span><span class="tag">PySpark</span><span class="tag">Dremio</span></div>
+      <button class="project-card__link" data-open-case="sg">Voir l'étude de cas →</button>
+    </article>
+
+    <article class="project-card" data-case="tutogenius">
+      <div class="project-card__top">
+        <span class="tag tag--violet">Étude de cas · GenAI</span>
+        <span class="project-card__year">2022</span>
+      </div>
+      <h3>Tutogenius — Bot GenAI de bout en bout</h3>
+      <p>Conception complète d'un assistant IA générative, de l'API à l'authentification et l'analytique.</p>
+      <div class="tags"><span class="tag">GCP</span><span class="tag">Cloud Run</span><span class="tag">Firebase</span></div>
+      <button class="project-card__link" data-open-case="tutogenius">Voir l'étude de cas →</button>
+    </article>
+
+    <article class="project-card">
+      <div class="project-card__top">
+        <span class="tag">Mission en cours</span>
+        <span class="project-card__year">2026</span>
+      </div>
+      <h3>Pipelines Phenix — Carrefour France</h3>
+      <p>Ingestion, transformation dbt et orchestration Composer pour les flux de données retail à grande échelle.</p>
+      <div class="tags"><span class="tag">GCP</span><span class="tag">dbt</span><span class="tag">BigQuery</span></div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-card__top">
+        <span class="tag">Projet</span>
+        <span class="project-card__year">2022–2023</span>
+      </div>
+      <h3>Plateforme ELT — OCP Nutricrops</h3>
+      <p>Plateforme de données Azure de bout en bout avec infrastructure as code et pipelines ELT multi-sources.</p>
+      <div class="tags"><span class="tag">Azure</span><span class="tag">Terraform</span><span class="tag">DBT</span></div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ CERTIFICATIONS ============ -->
+<section class="certifications container" id="certifications">
+  <div class="section-head">
+    <p class="eyebrow">06 — Crédentials</p>
+    <h2>Certifications</h2>
+  </div>
+
+  <div class="cert-grid">
+    <div class="cert-card">
+      <div class="cert-card__status cert-card__status--done">Obtenue</div>
+      <h3>Terraform Associate</h3>
+      <p class="cert-card__org">HashiCorp</p>
+    </div>
+    <div class="cert-card">
+      <div class="cert-card__status cert-card__status--progress">En cours</div>
+      <h3>CCA175 — Spark and Hadoop Developer</h3>
+      <p class="cert-card__org">Cloudera Certified Associate</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES FREELANCE ============ -->
+<section class="services container" id="services">
+  <div class="section-head">
+    <p class="eyebrow">07 — Collaboration</p>
+    <h2>Services freelance</h2>
+    <p class="section-sub">Des missions ponctuelles à l'accompagnement long terme.</p>
+  </div>
+
+  <div class="services__grid">
+    <div class="service-item"><span class="service-item__mark"></span>Conception de plateformes data</div>
+    <div class="service-item"><span class="service-item__mark"></span>Développement de pipelines</div>
+    <div class="service-item"><span class="service-item__mark"></span>Migration cloud</div>
+    <div class="service-item"><span class="service-item__mark"></span>Optimisation Spark</div>
+    <div class="service-item"><span class="service-item__mark"></span>Mise en place d'Airflow</div>
+    <div class="service-item"><span class="service-item__mark"></span>Architecture Data Lake</div>
+    <div class="service-item"><span class="service-item__mark"></span>Développement DBT</div>
+    <div class="service-item"><span class="service-item__mark"></span>Automatisation Terraform</div>
+    <div class="service-item"><span class="service-item__mark"></span>Audit et conseil data</div>
+    <div class="service-item"><span class="service-item__mark"></span>Accompagnement technique</div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact container" id="contact">
+  <div class="contact__panel">
+    <div class="section-head">
+      <p class="eyebrow">08 — Contact</p>
+      <h2>Discutons de votre projet</h2>
+      <p class="section-sub">En mission actuellement — ouvert à échanger sur de futures opportunités freelance.</p>
+    </div>
+
+    <div class="contact__grid">
+      <form class="contact-form" id="contact-form">
+        <label for="cf-name">Nom</label>
+        <input type="text" id="cf-name" name="name" required>
+
+        <label for="cf-email">Email</label>
+        <input type="email" id="cf-email" name="email" required>
+
+        <label for="cf-message">Message</label>
+        <textarea id="cf-message" name="message" rows="5" required></textarea>
+
+        <button type="submit" class="btn btn--primary">Envoyer le message</button>
+      </form>
+
+      <div class="contact-info">
+        <a href="mailto:abdellatif.gouali@gmail.com" class="contact-info__item">
+          <span class="contact-info__label">Email</span>
+          abdellatif.gouali@gmail.com
+        </a>
+        <a href="https://linkedin.com/in/gou-ali-abdellatif" target="_blank" rel="noopener" class="contact-info__item">
+          <span class="contact-info__label">LinkedIn</span>
+          linkedin.com/in/gou-ali-abdellatif
+        </a>
+        <a href="https://github.com/GOU-ALI" target="_blank" rel="noopener" class="contact-info__item">
+          <span class="contact-info__label">GitHub</span>
+          github.com/GOU-ALI
+        </a>
+        <div class="contact-info__item contact-info__item--static">
+          <span class="contact-info__label">Localisation</span>
+          Ain Chok, Casablanca
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div>
+      <p class="footer__name">Gou-Ali Abdellatif</p>
+      <p class="footer__role">Senior Data Engineer</p>
+    </div>
+    <div class="footer__links">
+      <a href="https://linkedin.com/in/gou-ali-abdellatif" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/GOU-ALI" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:abdellatif.gouali@gmail.com">Email</a>
+    </div>
+    <div class="footer__meta">
+      <p>© <span id="year"></span> Gou-Ali Abdellatif</p>
+      <p class="footer__stack">Site construit en HTML · CSS · JavaScript</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ MODALE ÉTUDES DE CAS ============ -->
+<div class="case-modal" id="case-modal" aria-hidden="true">
+  <div class="case-modal__backdrop" data-close-case></div>
+  <div class="case-modal__panel" role="dialog" aria-modal="true" aria-labelledby="case-modal-title">
+    <button class="case-modal__close" data-close-case aria-label="Fermer">✕</button>
+    <div id="case-modal-body"><!-- injecté par JS --></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
